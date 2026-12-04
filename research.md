@@ -11,6 +11,10 @@ Below, I highlight some recent works and provide code, when available, associate
 
 ## Preprints
 
+- **[A greedy approach to approximate tensor diagonalization](https://arxiv.org/abs/2612.02869)**<br>
+  A. Konstorum and A. Ma, 2026.<br>
+  [arXiv](https://arxiv.org/abs/2612.02869) · [Code](https://github.com/anna-math/tensor-diag-gain-greedy)
+
 - **[Weighted Randomized Kaczmarz for Sparsely Corrupted Linear Systems](https://arxiv.org/abs/2611.03889)**<br>
   J. Chen, Z. Cheng, Y. He, A. Kryshchenko, J. T. Chi, A. Ma, and J. Haddock, 2026.<br>
   [arXiv](https://arxiv.org/abs/2611.03889) · [Code](https://github.com/jamiehadd/GWRK)
